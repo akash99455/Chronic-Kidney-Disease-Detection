@@ -1,0 +1,13 @@
+# Chronic Kidney Disease Detection - pinned dependencies
+# Versions verified to install on Python 3.14 (prebuilt wheels available).
+Flask==3.0.3
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+python-dotenv==1.2.4
+PyMySQL==1.2.3
+pytest==9.1.1
+bcrypt==4.2.1
